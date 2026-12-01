@@ -1,6 +1,8 @@
+<p align="center"><img src=".github/assets/banner.png" alt="KrakenD plugin for Claude Code: build, validate and secure KrakenD in Claude Code" width="100%" /></p>
+
 # KrakenD plugin for Claude Code
 
-**Intelligent Claude Code plugin for KrakenD API Gateway with proactive Skills and Architecture Agent.**
+**Proactive Skills and an Architecture Agent for KrakenD API Gateway, inside Claude Code.**
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Plugin Version](https://img.shields.io/badge/Plugin-0.6.9-blue.svg)](https://github.com/krakend/claude-code-plugin)
