@@ -2,7 +2,7 @@
 
 ## Overview
 
-KrakenD AI Assistant is a Claude Code plugin that provides Skills and an Architecture Agent for KrakenD configuration assistance. The plugin automatically manages the [KrakenD MCP Server](https://github.com/krakend/mcp-server), which runs locally on your machine.
+The KrakenD plugin for Claude Code provides Skills and an Architecture Agent for KrakenD configuration assistance. The plugin automatically manages the [KrakenD MCP Server](https://github.com/krakend/mcp-server), which runs locally on your machine.
 
 ## Supported Versions
 
@@ -22,7 +22,7 @@ KrakenD takes cybersecurity seriously and follows a responsible disclosure proce
 ### How to Report
 
 **Email**: [email protected]
-- Include "KrakenD AI Assistant Security" in the subject line
+- Include "KrakenD plugin for Claude Code Security" in the subject line
 - Provide detailed information about the vulnerability
 - KrakenD will acknowledge receipt and provide next steps
 
