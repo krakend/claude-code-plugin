@@ -1,6 +1,8 @@
-# KrakenD AI Assistant for Claude Code
+<p align="center"><img src=".github/assets/banner.png" alt="KrakenD plugin for Claude Code: build, validate and secure KrakenD in Claude Code" width="100%" /></p>
 
-**Intelligent Claude Code plugin for KrakenD API Gateway with proactive Skills and Architecture Agent.**
+# KrakenD plugin for Claude Code
+
+**Proactive Skills and an Architecture Agent for KrakenD API Gateway, inside Claude Code.**
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Plugin Version](https://img.shields.io/badge/Plugin-0.6.9-blue.svg)](https://github.com/krakend/claude-code-plugin)
@@ -8,15 +10,15 @@
 
 ## Overview
 
-KrakenD AI Assistant is a powerful Claude Code plugin that brings intelligent KrakenD configuration assistance directly into your development workflow. It combines the universal [KrakenD MCP Server](https://github.com/krakend/mcp-server) with Claude Code-specific Skills and an Architecture Agent for an enhanced experience.
+The KrakenD plugin for Claude Code brings KrakenD configuration assistance into your development workflow. It combines the universal [KrakenD MCP Server](https://github.com/krakend/mcp-server) with Claude Code-specific Skills and an Architecture Agent for an enhanced experience.
 
 ### What Makes This Special?
 
-- 🎯 **Proactive Skills** - Auto-activate based on your actions and questions
-- 🏗️ **Architecture Agent** - Design multi-service API architectures
-- 🤖 **Automatic Binary Management** - Downloads and manages MCP server automatically
-- ✅ **Zero Configuration** - Works out of the box with SessionStart hook
-- 🔄 **Version Management** - Automatic version checking and updates
+- **Proactive Skills** - Auto-activate based on your actions and questions
+- **Architecture Agent** - Design multi-service API architectures
+- **Automatic Binary Management** - Downloads and manages MCP server automatically
+- **Zero Configuration** - Works out of the box with SessionStart hook
+- **Version Management** - Automatic version checking and updates
 
 ## Features
 
@@ -200,7 +202,7 @@ The plugin automatically downloads the correct MCP server version. If you see er
 ## Related Projects
 
 - **[KrakenD MCP Server](https://github.com/krakend/mcp-server)** - Universal MCP server (used by this plugin)
-- **[KrakenD](https://github.com/krakend/krakend-ce)** - Ultra-performant open-source API Gateway
+- **[KrakenD](https://github.com/krakend/krakend-ce)** - The open source API Gateway (Community Edition)
 
 ## Support
 
@@ -228,6 +230,6 @@ For security concerns, see [SECURITY.md](SECURITY.md).
 
 ---
 
-**Made with ❤️ by [KrakenD](https://www.krakend.io)**
+**Made with ♥ in Barcelona by [KrakenD](https://www.krakend.io)**
 
 *Enhanced AI assistance for the world's fastest API Gateway*

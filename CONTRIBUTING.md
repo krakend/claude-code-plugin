@@ -1,6 +1,6 @@
-# Contributing to KrakenD AI Assistant for Claude Code
+# Contributing to the KrakenD plugin for Claude Code
 
-Thank you for your interest in contributing to the KrakenD AI Assistant plugin!
+Thank you for your interest in contributing to the KrakenD plugin for Claude Code!
 
 ## Overview
 
@@ -358,4 +358,4 @@ By contributing, you agree that your contributions will be licensed under the Ap
 
 ---
 
-Thank you for helping make KrakenD AI Assistant better! 🚀
+Thank you for helping make the KrakenD plugin for Claude Code better!
