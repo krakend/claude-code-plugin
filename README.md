@@ -12,11 +12,11 @@ KrakenD AI Assistant is a powerful Claude Code plugin that brings intelligent Kr
 
 ### What Makes This Special?
 
-- 🎯 **Proactive Skills** - Auto-activate based on your actions and questions
-- 🏗️ **Architecture Agent** - Design multi-service API architectures
-- 🤖 **Automatic Binary Management** - Downloads and manages MCP server automatically
-- ✅ **Zero Configuration** - Works out of the box with SessionStart hook
-- 🔄 **Version Management** - Automatic version checking and updates
+- **Proactive Skills** - Auto-activate based on your actions and questions
+- **Architecture Agent** - Design multi-service API architectures
+- **Automatic Binary Management** - Downloads and manages MCP server automatically
+- **Zero Configuration** - Works out of the box with SessionStart hook
+- **Version Management** - Automatic version checking and updates
 
 ## Features
 
@@ -200,7 +200,7 @@ The plugin automatically downloads the correct MCP server version. If you see er
 ## Related Projects
 
 - **[KrakenD MCP Server](https://github.com/krakend/mcp-server)** - Universal MCP server (used by this plugin)
-- **[KrakenD](https://github.com/krakend/krakend-ce)** - Ultra-performant open-source API Gateway
+- **[KrakenD](https://github.com/krakend/krakend-ce)** - The open source API Gateway (Community Edition)
 
 ## Support
 
@@ -228,6 +228,6 @@ For security concerns, see [SECURITY.md](SECURITY.md).
 
 ---
 
-**Made with ❤️ by [KrakenD](https://www.krakend.io)**
+**Made with ♥ in Barcelona by [KrakenD](https://www.krakend.io)**
 
 *Enhanced AI assistance for the world's fastest API Gateway*
